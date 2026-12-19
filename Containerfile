@@ -1,4 +1,4 @@
-FROM quay.io/hummingbird/rust AS builder
+FROM quay.io/hummingbird/rust@sha256:2be865482552c8cb04ac1c84ccffe88a716cb38ed639895d7b1501dca5ce9e36 AS builder
 
 WORKDIR /build
 COPY Cargo.toml Cargo.lock .
